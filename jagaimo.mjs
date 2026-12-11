@@ -716,11 +716,11 @@ JG.JSON_stringify = function(doc, options={}) {
         }
         
         else if (typeof(node) === 'number') {
-            string += String(node);
+            string += JSON.stringify(node);
         }
         
         else if (typeof(node) === 'string') {
-            string += '"' + node + '"';
+            string += JSON.stringify(node);
         }
         
         else if (node === true) {
@@ -737,7 +737,7 @@ JG.JSON_stringify = function(doc, options={}) {
         }
         
         else {
-            string += '"' + String(node) + '"';
+            string += JSON.stringify(String(node));
         }
         
         return string;
